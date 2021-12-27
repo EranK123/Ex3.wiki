@@ -30,6 +30,12 @@ _Python Runtime:_
 
 As we can see, in most cases python is much slower than java.
 
+Java and Python graphs:
+
+![Java Graph](https://media.discordapp.net/attachments/771708714625138691/924935522927935498/unknown.png) 
+
+![Python Graph](https://cdn.discordapp.com/attachments/771708714625138691/924937028318134272/unknown.png)
+
 
 
 
